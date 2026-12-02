@@ -69,9 +69,7 @@ An independent software development initiative focused on creating digital produ
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet](https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet](https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet)" /> \</p>
 
 ### Frontend Development
 
@@ -101,15 +99,11 @@ An independent software development initiative focused on creating digital produ
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida\&bg_color=0d1117\&color=65d6ad\&line=65d6ad\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida\&bg_color=0d1117\&color=65d6ad\&line=65d6ad\&point=ffffff\&area=true\&hide_border=true)" width="100%" /> \</p>
 
 ### 🐍 Contribution Snake
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
-\</p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" /> \</p>
 
 ---
 
@@ -130,16 +124,6 @@ An independent software development initiative focused on creating digital produ
 
 I'm always interested in exchanging ideas, collaborating on projects, and building useful technology.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ElderAlmeiida](https://github.com/ElderAlmeiida)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/ElderAlmeiida](https://github.com/ElderAlmeiida)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<i>"Build things that matter. Keep learning. Keep shipping."\</i>
-\</p>
-
+\<p align="center">   \<i>"Build things that matter. Keep learning. Keep shipping."\</i> \</p>
