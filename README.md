@@ -1,129 +1,141 @@
-# 👋 Hey, I'm Elder Almeida!
+# 👋 Olá, eu sou Elder Almeida!
 
-### Full Stack Developer | Software Engineering | Building Real-World Solutions
+<div align="center">
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=65D6AD&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Ruby+on+Rails+%7C+React+%7C+Java;Building+and+maintaining+real-world+systems;From+code+to+production+infrastructure](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=65D6AD\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;Ruby+on+Rails+%7C+React+%7C+Java;Building+and+maintaining+real-world+systems;From+code+to+production+infrastructure)" alt="Typing SVG" /> \</p>
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
 
-\<p align="center">   \<a href="[https://github.com/ElderAlmeiida](https://github.com/ElderAlmeiida)">     \<img src="[https://img.shields.io/badge/GitHub-ElderAlmeiida-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-ElderAlmeiida-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+### Desenvolvedor Full Stack | Engenharia de Software | Soluções Reais
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=65D6AD&center=true&vCenter=true&width=750&lines=Desenvolvedor+Full+Stack;Ruby+on+Rails+%7C+React+%7C+Java;Construindo+sistemas+reais;Do+c%C3%B3digo+%C3%A0+infraestrutura+de+produ%C3%A7%C3%A3o" alt="Apresentação animada" />
 
-## 🧑‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-ElderAlmeiida-181717?style=for-the-badge&logo=github)](https://github.com/ElderAlmeiida)
 
-I'm a Brazilian software developer focused on building practical, scalable, and maintainable software solutions.
-
-My experience combines software development, system validation, API integrations, data migration, automation, and production infrastructure.
-
-I enjoy understanding problems beyond the code itself — from database modeling and backend architecture to deployment, monitoring, and real-world usage.
-
-- 🔭 Currently developing independent and collaborative software projects.
-- 🚀 Building **SUEI**, an academic ERP platform.
-- 🏢 Developing solutions and digital products through **Elcreat**.
-- 💼 Working with software validation, integrations, automation, and system migration.
-- 🌱 Constantly improving my knowledge of software architecture, clean code, and DevOps.
-- 🤝 Interested in open-source projects and meaningful collaborations.
-
-> I believe good software is not just about writing code. It's about solving problems and delivering solutions that work.
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🧑‍💻 Sobre mim
 
-### 🎓 SUEI — Academic Management Platform
+Sou desenvolvedor de software brasileiro, interessado em construir soluções práticas, escaláveis e sustentáveis.
 
-A modular academic ERP designed to centralize educational institution management.
+Minha experiência envolve desenvolvimento de sistemas, validação de software, integrações de APIs, migração de dados, automações e infraestrutura de produção.
 
-**Main areas:**
+Gosto de compreender os problemas além do código: desde modelagem de banco de dados e arquitetura backend até implantação, monitoramento e experiência de utilização.
 
-- Student and enrollment management.
-- Courses, classrooms, and academic structures.
-- Teacher and student portals.
-- Academic activities and learning materials.
-- Role-based access control.
-- Institutional configuration and customization.
-- Financial management roadmap.
+- 🔭 Desenvolvendo projetos independentes e colaborativos.
+- 🚀 Criando o **SUEI**, uma plataforma ERP para gestão acadêmica.
+- 🏢 Desenvolvendo soluções e produtos digitais através da **Elcreat**.
+- 💼 Atuando com validação de sistemas, integrações, automação e migração de dados.
+- 🌱 Aprofundando conhecimentos em arquitetura de software, Clean Code e DevOps.
+- 🤝 Interessado em projetos open source e colaborações relevantes.
 
-**Technologies:** Ruby on Rails, PostgreSQL, Docker, Cloudflare R2.
-
-🔗 [Production Environment](https://ibl.suei.elcreat.com)
+> Acredito que desenvolver software não é apenas escrever código, mas resolver problemas e entregar soluções que realmente funcionam.
 
 ---
 
-### 💻 Elcreat — Software & Digital Solutions
+## 🚀 Projetos em destaque
 
-An independent software development initiative focused on creating digital products, web applications, automation, and technology solutions.
+### 🎓 SUEI — Sistema de Gestão Acadêmica
 
-**Main areas:**
+Plataforma ERP modular desenvolvida para centralizar e simplificar a administração de instituições de ensino.
 
-- Custom web applications.
-- Modular website platforms.
-- Business automation.
-- Backend and API development.
-- Infrastructure and deployment.
+**Principais funcionalidades:**
+- Gestão de alunos e matrículas.
+- Cursos, turmas e estruturas acadêmicas.
+- Portais para professores e alunos.
+- Atividades e materiais didáticos.
+- Controle de acesso por permissões.
+- Personalização institucional.
+- Planejamento de módulo financeiro.
 
-**Technologies:** NestJS, React, TypeScript, Node.js, Prisma, MySQL, Docker.
+**Tecnologias:** Ruby on Rails, PostgreSQL, Docker e Cloudflare R2.
 
----
+🔗 [Acessar ambiente de produção](https://ibl.suei.elcreat.com)
 
-## 🛠️ Technology Stack
+### 💻 Elcreat — Software e Soluções Digitais
 
-### Backend Development
+Iniciativa independente de desenvolvimento de software, voltada à criação de produtos digitais, aplicações web e soluções de automação.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet](https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet)" /> \</p>
+**Áreas de atuação:**
+- Aplicações web personalizadas.
+- Plataformas modulares.
+- Automação de processos.
+- Desenvolvimento de APIs.
+- Infraestrutura e implantação.
 
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,html,css,tailwind](https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,html,css,tailwind)" />
-\</p>
-
-### Databases & Infrastructure
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux,nginx,git,github](https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux,nginx,git,github)" /> \</p>
-
-### Tools & Workflow
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma](https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma)" />
-\</p>
+**Tecnologias:** NestJS, React, TypeScript, Node.js, Prisma, MySQL e Docker.
 
 ---
 
-## 📊 GitHub Analytics
+## 🛠️ Tecnologias
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ElderAlmeiida\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</p>
+### Backend
+<img src="https://skillicons.dev/icons?i=ruby,rails,java,spring,nodejs,nestjs,python,dotnet" />
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ElderAlmeiida\&theme=tokyonight\&hide_border=true)" /> \</p>
+### Frontend
+<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,html,css,tailwind" />
 
----
+### Banco de dados e infraestrutura
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux,nginx,git,github" />
 
-## 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida\&bg_color=0d1117\&color=65d6ad\&line=65d6ad\&point=ffffff\&area=true\&hide_border=true)" width="100%" /> \</p>
-
-### 🐍 Contribution Snake
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" /> \</p>
+### Ferramentas
+<img src="https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma" />
 
 ---
 
-## 🔥 What I'm Focused On
+## 📊 Estatísticas do GitHub
 
-| Area                  | Focus                                      |
-| --------------------- | ------------------------------------------ |
-| Backend Engineering   | Ruby on Rails, Java, NestJS                |
-| Frontend Engineering  | React, TypeScript                          |
-| Software Architecture | Modular systems, maintainability           |
-| DevOps                | Docker, Linux, Nginx, deployments          |
-| Databases             | PostgreSQL, MySQL                          |
-| Automation            | API integrations, scripts, data validation |
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 📬 Let's Connect
+## 📈 Histórico de contribuições
 
-I'm always interested in exchanging ideas, collaborating on projects, and building useful technology.
+<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/ElderAlmeiida](https://github.com/ElderAlmeiida)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true" />
 
-\<p align="center">   \<i>"Build things that matter. Keep learning. Keep shipping."\</i> \</p>
+</div>
+
+### 🐍 Minha atividade no GitHub
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições GitHub" />
+
+</div>
+
+---
+
+## 🎯 Atualmente focado em
+
+| Área | Tecnologias e objetivos |
+|---|---|
+| Backend | Ruby on Rails, Java, NestJS |
+| Frontend | React, TypeScript |
+| Arquitetura | Sistemas modulares e escalabilidade |
+| DevOps | Docker, Linux, Nginx |
+| Banco de dados | PostgreSQL, MySQL |
+| Automação | APIs, scripts e validação de dados |
+
+---
+
+## 📬 Vamos conversar?
+
+Estou sempre aberto a trocar experiências, colaborar em projetos e desenvolver soluções interessantes.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ElderAlmeiida)
+
+**"Construir. Aprender. Evoluir. Entregar."**
+
+</div>
