@@ -97,21 +97,22 @@ Iniciativa independente de desenvolvimento de software, voltada à criação de 
 
 ---
 
+
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
 
 <a href="https://github.com/ElderAlmeiida">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="Estatísticas do GitHub" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
 </a>
 
 <a href="https://github.com/ElderAlmeiida">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas" />
 </a>
 
 <br />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+<img width="70%" src="https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 
 </div>
 
@@ -121,7 +122,7 @@ Iniciativa independente de desenvolvimento de software, voltada à criação de 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true" alt="Histórico de contribuições" />
 
 </div>
 
@@ -131,11 +132,10 @@ Iniciativa independente de desenvolvimento de software, voltada à criação de 
 
 <div align="center">
 
-<p>
-  <img width="100%" src="https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub" />
-</p>
+<img width="100%" src="https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub" />
 
 </div>
+
 
 ---
 
