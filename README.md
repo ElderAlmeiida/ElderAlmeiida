@@ -1,13 +1,16 @@
+
+
 # ELDER ALMEIDA
+
 ### SOFTWARE DEVELOPER · FULL STACK ENGINEER
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1000&color=65D6AD&center=true&vCenter=true&width=650&lines=Designing+systems%2C+not+just+interfaces.;Engineering+ideas+into+reality.;Code+%2F+Architecture+%2F+Innovation." alt="Introduction" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1000&color=65D6AD&center=true&vCenter=true&width=650&lines=Designing+systems%2C+not+just+interfaces.;Engineering+ideas+into+reality.;Code+%2F+Architecture+%2F+Innovation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3500\&pause=1000\&color=65D6AD\&center=true\&vCenter=true\&width=650\&lines=Designing+systems%2C+not+just+interfaces.;Engineering+ideas+into+reality.;Code+%2F+Architecture+%2F+Innovation)" alt="Introduction" />
 
-**[PORTFOLIO](https://elderalmeiida.github.io/Resume) / [GITHUB](https://github.com/ElderAlmeiida)**
+[**EXPLORE MY PORTFOLIO**](https://elderalmeiida.github.io/Resume)
 
-</div>
+\</div>
 
 ---
 
@@ -30,6 +33,7 @@ Currently exploring the intersection of software engineering, product developmen
 ## 02 / SELECTED WORK
 
 ### [01] SUEI
+
 **ACADEMIC MANAGEMENT PLATFORM**
 
 A modular ERP designed to simplify educational institution management.
@@ -37,6 +41,7 @@ A modular ERP designed to simplify educational institution management.
 `Ruby on Rails` `PostgreSQL` `Docker`
 
 ### [02] ELCREAT
+
 **SOFTWARE & DIGITAL SOLUTIONS**
 
 An independent technology initiative focused on software development, web applications and digital products.
@@ -48,75 +53,74 @@ An independent technology initiative focused on software development, web applic
 ## 03 / TECHNOLOGY STACK
 
 ### PROGRAMMING LANGUAGES
-<sub>THE LANGUAGES I USE TO BUILD</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=ruby,java,javascript,typescript,python" />
-</div>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=ruby,java,javascript,typescript,python](https://skillicons.dev/icons?i=ruby,java,javascript,typescript,python)" />
+\</div>
 
 ### FRAMEWORKS & LIBRARIES
-<sub>THE TOOLS BEHIND MY APPLICATIONS</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=rails,spring,nodejs,nestjs,react,nextjs,flask,dotnet,tailwind" />
-</div>
+\<div align="left"> \<img src="[https://skillicons.dev/icons?i=rails,spring,nestjs,react,nextjs,flask,dotnet,tailwind](https://skillicons.dev/icons?i=rails,spring,nestjs,react,nextjs,flask,dotnet,tailwind)" /> \</div>
+
+### RUNTIME & BACKEND
+
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</div>
 
 ### DATABASES
-<sub>DATA MODELING & STORAGE</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
-</div>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,redis,prisma](https://skillicons.dev/icons?i=postgres,mysql,redis,prisma)" />
+\</div>
 
 ### INFRASTRUCTURE & DEVOPS
-<sub>DEPLOYMENT, ENVIRONMENTS & VERSION CONTROL</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,git,github" />
-</div>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,git,github](https://skillicons.dev/icons?i=docker,linux,nginx,cloudflare,git,github)" />
+\</div>
 
 ### DEVELOPMENT TOOLS
-<sub>MY DAILY WORKSPACE</sub>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma" />
-</div>
-
----
-
-## 04 / GITHUB STATISTICS
-
-<div align="center">
-
-<img height="175" src="https://github-stats-extended.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" />
-
-<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true" />
-
-</div>
+\<div align="left">
+\<img src="[https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma](https://skillicons.dev/icons?i=vscode,idea,postman,bash,figma)" />
+\</div>
 
 ---
 
-## 05 / COMMIT HISTORY
+## 04 / GITHUB ANALYTICS
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=ElderAlmeiida&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ElderAlmeiida\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
 
-</div>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=ElderAlmeiida\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=ElderAlmeiida&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ElderAlmeiida\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
-## 06 / CONTRIBUTION MATRIX
+## 05 / CONTRIBUTION ACTIVITY
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida&bg_color=0d1117&color=65d6ad&line=65d6ad&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ElderAlmeiida\&bg_color=0d1117\&color=65d6ad\&line=65d6ad\&point=ffffff\&area=true\&hide_border=true)" />
 
-</div>
+\</div>
+
+---
+
+## 06 / CONTRIBUTION HISTORY
+
+\<div align="center">
+
+\<img width="100%" src="[https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/ElderAlmeiida/ElderAlmeiida/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation" />
+
+\</div>
 
 ---
 
@@ -126,14 +130,13 @@ An independent technology initiative focused on software development, web applic
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### LET'S CREATE SOMETHING MEANINGFUL.
 
 **BUILD / LEARN / EXPERIMENT / DELIVER**
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-65D6AD?style=for-the-badge&logo=googlechrome&logoColor=black)](https://elderalmeiida.github.io/Resume)
+\<sub>ELDER ALMEIDA © 2026 — SOFTWARE & TECHNOLOGY\</sub>
 
-<sub>ELDER ALMEIDA © 2026 — SOFTWARE & TECHNOLOGY</sub>
+\</div>
 
-</div>
